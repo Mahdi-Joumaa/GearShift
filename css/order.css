@@ -1,0 +1,237 @@
+* {
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+html{
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background-color: rgb(10, 10, 10);
+}
+#container {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  background-color: rgb(10, 10, 10);
+}
+nav {
+  background-color: rgb(26, 26, 26);
+  position: sticky;
+  top: 0px;
+  z-index: 3;
+}
+nav ul {
+  display: flex;
+  padding: 10px;
+  margin: 0;
+  justify-content: center;
+  list-style-type: none;
+  align-items: center;
+  gap: 5%;
+}
+nav ul li a {
+  color: lightgray;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 10px;
+  border-radius: 15px;
+  transition: background-color 0.4s ease; /* smooth color change when you hover*/
+}
+nav ul li a:hover {
+  background-color: rgb(230, 57, 70);
+  color: black;
+}
+#burger {
+  display: none;
+  cursor: pointer;
+}
+#burgernav {
+  display: none;
+}
+
+header h1 {
+  color: rgb(178, 34, 34);
+  text-align: center;
+  margin-top: 50px;
+  font-size: 50px;
+  border-bottom: 5px solid rgb(230, 57, 70);
+  border-radius: 50px;
+  width: 60%;
+  margin-left: 20%;
+  font-style: italic;
+  transition: all 0.3s ease;
+}
+header h1:hover {
+  color: rgb(10, 10, 10);
+  border-color: lightgray;
+  background-color: rgb(230, 57, 70);
+}
+#category {
+  font-size: larger;
+}
+#category ul {
+  display: flex;
+  padding: 10px;
+  margin: 0;
+  justify-content: center;
+  list-style-type: none;
+  align-items: center;
+  gap: 5%;
+}
+#category ul li {
+  color: lightgray;
+}
+#category ul li a {
+  color: lightgray;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 10px;
+  border-radius: 15px;
+  transition: background-color 0.4s ease; /* smooth color change when you hover*/
+}
+#category ul li a:hover {
+  background-color: rgb(230, 57, 70);
+  color: black;
+}
+.gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 75px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+.catpart h1 {
+  color: lightgray;
+  margin-left: 50px;
+  font-style: italic;
+  text-decoration: underline;
+  transition: all 0.3s ease;
+  margin-bottom: 50px;
+  display: inline-block;
+}
+.catpart h1:hover {
+  color: rgb(178, 34, 34);
+}
+.gallery .part {
+  display: flex;
+  flex-direction: column;
+  border: 3px solid rgb(178, 34, 34);
+}
+.gallery .part h3 {
+  color: lightgray;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 25px;
+}
+.gallery .part h4 {
+  color: lightgray;
+  text-align: center;
+  margin-top: 0;
+  font-size: larger;
+}
+.gallery .part .button {
+  border-top: 3px solid rgb(230, 57, 70);
+  padding: 0 10px;
+}
+.gallery .part h2 {
+  text-align: center;
+  background-color: rgb(178, 34, 34);
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+.gallery .part h2 a {
+  text-decoration: none;
+  color: lightgray;
+}
+footer {
+  font-size: small;
+  background-color: rgb(26, 26, 26);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+footer p,
+footer a {
+  margin-top: 0;
+  margin-bottom: 13px ;
+  color: lightgray;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  padding: 5px;
+}
+footer a:hover {
+  color: rgb(230, 57, 70);
+}
+footer .contact {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+footer .terms {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+@media only screen and (max-width: 850px) {
+  nav ul {
+    justify-content: space-between;
+    padding: 10px 25px;
+  }
+
+  nav ul li:not(:first-child):not(#burger) {
+    display: none; /* Hide all items except the first */
+  }
+
+  #burger {
+    display: block; /* Show the burger menu */
+  }
+
+  #burgernav {
+    display: block;
+    background-color: rgb(26, 26, 26, 0.65);
+    height: 100vh;
+    position: fixed;
+    top: 0px;
+    left: 100%;
+    width: 100%;
+    z-index: 2;
+    font-size: 45px;
+    transition: left 0.2s ease;
+  }
+  #burgernav ul {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin: 0;
+    justify-content: center;
+    list-style-type: none;
+    align-items: center;
+    gap: 5%;
+    gap: 40px;
+    padding-top: 100px;
+    align-items: flex-end;
+  }
+  #burgernav ul li a {
+    color: lightgray;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 10px;
+    border-radius: 15px;
+    transition: background-color 0.4s ease; /* smooth color change when you hover*/
+  }
+  #burgernav ul li a:hover {
+    background-color: rgb(230, 57, 70);
+    color: black;
+  }
+  #category ul{
+    flex-direction: column;
+    gap: 20px;
+  }
+}

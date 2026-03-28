@@ -1,0 +1,230 @@
+* {
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: rgb(10, 10, 10);
+  z-index: 1;
+}
+#container {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  background-color: rgb(10, 10, 10);
+  background-image: url(../assets/images/bgcar.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+nav {
+  background-color: rgb(26, 26, 26);
+  position: sticky;
+  top: 0px;
+  z-index: 3;
+}
+nav ul {
+  display: flex;
+  padding: 10px;
+  margin: 0;
+  justify-content: center;
+  list-style-type: none;
+  align-items: center;
+  gap: 5%;
+}
+nav ul li a {
+  color: lightgray;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 10px;
+  border-radius: 15px;
+  transition: background-color 0.4s ease; /* smooth color change when you hover*/
+}
+nav ul li a:hover {
+  background-color: rgb(230, 57, 70);
+  color: black;
+}
+#burger {
+  display: none;
+  cursor: pointer;
+}
+#burgernav {
+  display: none;
+}
+header {
+  margin-left: 50px;
+}
+header h1 {
+  color: rgb(178, 34, 34);
+  font-size: 50px;
+  font-style: italic;
+}
+header p {
+  color: lightgray;
+}
+#container #repair {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: stretch;
+  gap: 50px;
+}
+#container #form {
+  text-align: center;
+  background-color: rgb(26, 26, 26);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 30px;
+  width: 40%;
+  height: 500px;
+  border-radius: 20px;
+  margin-left: 25px;
+  margin-right: 25px;
+}
+
+#form input::-webkit-calendar-picker-indicator {
+  filter: invert(1); /* turns it white */
+}
+
+#form select {
+  background-color: rgb(10, 10, 10);
+  color: lightgray;
+  height: 50px;
+  border: none;
+}
+
+#container #form input {
+  height: 50px;
+  background-color: rgb(10, 10, 10);
+  border: none;
+  color: lightgray;
+}
+
+#container #form textarea {
+  background-color: rgb(10, 10, 10);
+  border: none;
+  color: lightgray;
+}
+
+#container #form button {
+  height: 50px;
+  background-color: rgb(230, 57, 70);
+  border: none;
+  color: lightgray;
+  border-radius: 10px;
+}
+
+#container #form button:hover {
+  background-color: rgb(178, 34, 34);
+}
+#container #form button:active {
+  background-color: rgb(150, 34, 34);
+}
+
+#container #warranty {
+  background-color: rgb(150, 34, 34);
+  padding: 15px;
+  width: 40%;
+  text-align: center;
+  border-radius: 10px;
+  height: 500px;
+  margin-right: 25px;
+  margin-left: 25px;
+  overflow-y: auto;
+}
+#container #warranty h1 {
+  color: lightgray;
+  font-size: 50px;
+}
+#container #warranty p {
+  color: lightgray;
+}
+textarea{
+  resize: none;
+}
+footer {
+  font-size: small;
+  background-color: rgb(26, 26, 26);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+footer p,
+footer a {
+  margin-top: 0;
+  margin-bottom: 13px ;
+  color: lightgray;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  padding: 5px;
+}
+footer a:hover {
+  color: rgb(230, 57, 70);
+}
+footer .contact {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+footer .terms {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+@media only screen and (max-width: 850px) {
+  nav ul {
+    justify-content: space-between;
+    padding: 10px 25px;
+  }
+
+  nav ul li:not(:first-child):not(#burger) {
+    display: none; /* Hide all items except the first */
+  }
+
+  #burger {
+    display: block; /* Show the burger menu */
+  }
+
+  #burgernav {
+    display: block;
+    background-color: rgb(26, 26, 26, 0.65);
+    height: 100vh;
+    position: fixed;
+    top: 0px;
+    left: 100%;
+    width: 100%;
+    z-index: 2;
+    font-size: 45px;
+    transition: left 0.2s ease;
+  }
+  #burgernav ul {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin: 0;
+    justify-content: center;
+    list-style-type: none;
+    align-items: center;
+    gap: 5%;
+    gap: 40px;
+    padding-top: 100px;
+    align-items: flex-end;
+  }
+  #burgernav ul li a {
+    color: lightgray;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 10px;
+    border-radius: 15px;
+    transition: background-color 0.4s ease; /* smooth color change when you hover*/
+  }
+  #burgernav ul li a:hover {
+    background-color: rgb(230, 57, 70);
+    color: black;
+  }
+}

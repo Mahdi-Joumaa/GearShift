@@ -1,0 +1,227 @@
+* {
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: rgb(10, 10, 10);
+  z-index: 1;
+}
+#container {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  background-color: rgb(10, 10, 10);
+}
+nav {
+  background-color: rgb(26, 26, 26);
+  margin-bottom: calc(
+    100vh - 200px
+  ); /*margin bottom= screen height - 200 pixels (responsive)*/
+  position: sticky;
+  top: 0px;
+  z-index: 3;
+}
+nav ul {
+  display: flex;
+  padding: 10px;
+  margin: 0;
+  justify-content: center;
+  list-style-type: none;
+  align-items: center;
+  gap: 5%;
+}
+nav ul li a {
+  color: lightgray;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 10px;
+  border-radius: 15px;
+  transition: background-color 0.4s ease; /* smooth color change when you hover*/
+}
+nav ul li a:hover {
+  background-color: rgb(230, 57, 70);
+  color: black;
+}
+#burger {
+  display: none;
+  cursor: pointer;
+}
+#burgernav {
+  display: none;
+}
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+header {
+  display: flex;
+  color: lightgray;
+  flex-direction: column;
+  align-items: center;
+  border-bottom: 5px solid rgb(230, 57, 70);
+  width: 75%;
+  margin-left: 12.5%;
+  margin-right: 12.5%;
+  border-radius: 50px;
+}
+header h1 {
+  margin-bottom: 0;
+}
+header p{
+  text-align: center;
+}
+#services {
+  color: rgb(178, 34, 34);
+  text-align: center;
+}
+#services-p {
+  font-style: italic;
+}
+#brdr {
+  border-bottom: solid rgb(230, 57, 70) 5px;
+}
+#text-head {
+  width: 100%;
+}
+.text-img {
+  display: flex;
+  gap: 50px;
+  justify-content: space-around;
+  padding: 20px;
+  margin-left: 50px;
+  margin-right: 50px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.text-img:nth-child(even) {
+  flex-direction: row-reverse;
+}
+.text-img .text {
+  color: lightgray;
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+}
+.text-img .text h1 {
+  color: rgb(178, 34, 34);
+}
+.text-img img {
+  border-radius: 50px;
+}
+.text-img a {
+  color: lightgray;
+  text-decoration: none;
+  background-color: rgb(178, 34, 34);
+  padding: 15px;
+  width: 150px;
+  text-align: center;
+  border-radius: 5px;
+}
+.text-img a:hover {
+  box-shadow: 0 0 5px 1px rgb(255, 0, 50);
+}
+footer {
+  font-size: small;
+  background-color: rgb(26, 26, 26);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+footer p,
+footer a {
+  margin-top: 0;
+  margin-bottom: 13px ;
+  color: lightgray;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  padding: 5px;
+}
+footer a:hover {
+  color: rgb(230, 57, 70);
+}
+footer .contact {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+footer .terms {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+@media only screen and (max-width: 1154px) {
+  .text-img:nth-child(even) {
+    flex-direction: row;
+  }
+  .text-img {
+    flex-wrap: wrap;
+  }
+  .text-img .text {
+    width: 100%;
+  }
+  img {
+    width: 100%;
+  }
+}
+@media only screen and (max-width: 850px) {
+  nav ul {
+    justify-content: space-between;
+    padding: 10px 25px;
+  }
+
+  nav ul li:not(:first-child):not(#burger) {
+    display: none; /* Hide all items except the first */
+  }
+
+  #burger {
+    display: block; /* Show the burger menu */
+  }
+
+  #burgernav {
+    display: block;
+    background-color: rgb(26, 26, 26, 0.65);
+    height: 100vh;
+    position: fixed;
+    top: 0px;
+    left: 100%;
+    width: 100%;
+    z-index: 2;
+    font-size: 45px;
+    transition: left 0.2s ease;
+  }
+  #burgernav ul {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin: 0;
+    justify-content: center;
+    list-style-type: none;
+    align-items: center;
+    gap: 5%;
+    gap: 40px;
+    padding-top: 100px;
+    align-items: flex-end;
+  }
+  #burgernav ul li a {
+    color: lightgray;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 10px;
+    border-radius: 15px;
+    transition: background-color 0.4s ease; /* smooth color change when you hover*/
+  }
+  #burgernav ul li a:hover {
+    background-color: rgb(230, 57, 70);
+    color: black;
+  }
+}

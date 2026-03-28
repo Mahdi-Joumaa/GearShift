@@ -1,0 +1,207 @@
+*{
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: rgb(10, 10, 10);
+  z-index: 1;
+
+}
+#container {
+  background-color: rgb(10, 10, 10);
+}
+nav {
+  background-color: rgb(26, 26, 26);
+  position: sticky;
+  top: 0px;
+  z-index: 3;
+}
+nav ul {
+  display: flex;
+  padding: 10px;
+  margin: 0;
+  justify-content: center;
+  list-style-type: none;
+  align-items: center;
+  gap: 5%;
+}
+nav ul li a {
+  color: lightgray;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 10px;
+  border-radius: 15px;
+  transition: background-color 0.4s ease; /* smooth color change when you hover*/
+}
+nav ul li a:hover {
+  background-color: rgb(230, 57, 70);
+  color: black;
+}
+#burger {
+  display: none;
+  cursor: pointer;
+}
+#burgernav {
+  display: none;
+}
+
+header{
+	color: rgb(178, 34, 34);
+	margin-top: 100px;
+	font-size: 50px;
+	text-align: center;
+	font-style: italic;
+	font-weight: bolder;
+}
+
+#container{
+	display: flex;
+	flex-wrap: wrap;
+	gap: 50px;
+	justify-content: center;
+	margin-top: 100px;
+}
+
+#container #contact{
+	text-align: center;
+	background-color: rgb(26, 26, 26);
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	padding: 30px;
+	width: 600px;
+	height: 500px;
+}
+#container #contact input{
+	height: 50px;
+	background-color: rgb(10, 10, 10);
+	border: none;
+	color: lightgray;
+}
+#container #contact textarea{
+	background-color: rgb(10, 10, 10);
+	border: none;
+	color: lightgray;
+
+}
+#container #contact button{
+	height: 50px;
+	background-color: rgb(230, 57, 70);
+	border: none;
+	color: lightgray;
+	border-radius: 10px;
+}
+#container #contact button:hover{
+	background-color: rgb(178, 34, 34);
+}
+#container #contact button:active{
+	background-color: rgb(150, 34, 34);
+}
+#container #contact h1, #info h1{
+	color: rgb(178, 34, 34);
+}
+
+#container #info{
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	background-color: rgb(26, 26, 26);
+	justify-content: space-between;
+	gap: 25px;
+	padding: 30px;
+	width: 600px;
+	height: 500px;
+}
+#container #info p{
+	color: lightgray;
+}
+textarea{
+	resize: none;
+}
+footer {
+  font-size: small;
+  background-color: rgb(26, 26, 26);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 20px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+footer p,
+footer a {
+  margin-top: 0;
+  margin-bottom: 13px ;
+  color: lightgray;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  padding: 5px;
+}
+footer a:hover {
+  color: rgb(230, 57, 70);
+}
+footer .contact {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+footer .terms {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+@media only screen and (max-width: 850px) {
+  nav ul {
+    justify-content: space-between;
+    padding: 10px 25px;
+  }
+
+  nav ul li:not(:first-child):not(#burger) {
+    display: none; /* Hide all items except the first */
+  }
+
+  #burger {
+    display: block; /* Show the burger menu */
+  }
+
+  #burgernav {
+    display: block;
+    background-color: rgb(26, 26, 26, 0.65);
+    height: 100vh;
+    position: fixed;
+    top: 0px;
+    left: 100%;
+    width: 100%;
+    z-index: 2;
+    font-size: 45px;
+    transition: left 0.2s ease;
+  }
+  #burgernav ul {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin: 0;
+    justify-content: center;
+    list-style-type: none;
+    align-items: center;
+    gap: 5%;
+    gap: 40px;
+    padding-top: 100px;
+    align-items: flex-end;
+  }
+  #burgernav ul li a {
+    color: lightgray;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 10px;
+    border-radius: 15px;
+    transition: background-color 0.4s ease; /* smooth color change when you hover*/
+  }
+  #burgernav ul li a:hover {
+    background-color: rgb(230, 57, 70);
+    color: black;
+  }
+}
